@@ -1,0 +1,20 @@
+{
+  "name": "duplicate_url_discarder",
+  "package": "duplicate-url-discarder",
+  "version": "1.0.0",
+  "title": "مكتبة duplicate_url_discarder للغة APL",
+  "description": "مكتبة duplicate_url_discarder للغة APL. كلمات عربية للغة APL تلف حزمة duplicate_url_discarder.",
+  "entry": "duplicate_url_discarder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "duplicate-url-discarder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "duplicate_url_discarder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-duplicate_url_discarder"
+}
