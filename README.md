@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة duplicate_url_discarder للغة APL
 
 مكتبة duplicate_url_discarder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `duplicate_url_discarder`.
